@@ -1,7 +1,6 @@
 #include <Eigen/Dense>
 #include <iostream>
 #include <jpeglib.h>
-#include <libpng/png.h>
 
 using Eigen::MatrixXd;
 using Eigen::VectorXd;

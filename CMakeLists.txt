@@ -11,7 +11,6 @@ add_subdirectory(third-party/eigen-5.0.0)
 
 target_include_directories(deeplearning PRIVATE ${JPEG_INCLUDE_DIR})
 
-
 target_link_libraries(
     deeplearning
     PRIVATE
