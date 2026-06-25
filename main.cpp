@@ -1,10 +1,25 @@
 #include <Eigen/Dense>
 #include <iostream>
 #include <jpeglib.h>
+#include <png.h>
 
 using Eigen::MatrixXd;
 using Eigen::VectorXd;
-class ImageIOManager {};
+class ImageIOManager {
+  std::string readpath_;
+  std::string savepath_;
+  std::vector<int8_t> data_;
+
+public:
+  std::vector<int8_t> data() { return data_; }
+  ImageIOManager(std::string readpath, std::string savepath)
+      : readpath_(readpath), savepath_(savepath) {}
+
+  void readImages() {
+    std::ifstream ifile();
+  }
+  void saveImages() {}
+};
 
 class Layer {
   int input;
